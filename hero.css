@@ -1,0 +1,16 @@
+/*Hero section*/
+.hero{
+    padding: 5rem 0;
+}
+
+.hero-grid{
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap:3.5rem;
+    align-items: center;
+}
+
+.badge{
+    display: inline-block;
+    font-size: 0.78rem;
+}
