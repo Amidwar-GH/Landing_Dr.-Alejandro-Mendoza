@@ -13,4 +13,83 @@
 .badge{
     display: inline-block;
     font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.hero h1{
+    font-size: clamp(2.2rem, 4vw, 3.1rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+}
+
+.subtitle{
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--secondary);
+    margin-bottom: 1rem;
+}
+
+.description{
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    max-width: 540px;
+}
+
+.hero-actions{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.btn-primary{
+    display: inline-block;
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 0.85rem 1.75rem;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border-radius: 30px;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover{
+    background-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+
+.social-bar{
+    display: flex;
+    gap: 0.85rem;
+    align-items: center;
+}
+
+.social-link{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--secondary);
+    text-decoration: none;
+    transition: border-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.social-link svg{
+    width: 18px;
+    height: 18px;
+}
+
+.social-link:hover{
+    border-color:var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px)
 }
