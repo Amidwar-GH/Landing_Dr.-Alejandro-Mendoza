@@ -1,0 +1,26 @@
+.profile-content{
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.credentials{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.cred-item strong{
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+.cred-item span{
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
