@@ -1,0 +1,15 @@
+@media (max-width: 768px){
+    .hero{
+        padding: 3rem 0;
+    }
+
+    .hero-grid{
+        grid-template-columns: 1fr;
+        gap:2.5rem;
+    }
+
+    .nav-links{
+        gap: 1rem;
+        font-size: 0.85rem;
+    }
+}
